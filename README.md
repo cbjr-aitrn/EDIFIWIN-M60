@@ -1,5 +1,7 @@
 # Edifier M60 Control (Windows 11)
 
+> **Disclaimer:** This application has **no relation, affiliation, sponsorship, or endorsement** from the official **Edifier** company. It is a completely standalone and independent development, provided **"as is" with no warranties of any kind**, express or implied.
+
 Native Windows 11 desktop control app for **Edifier M60** USB desktop audio monitors, styled in Fluent Dark.
 
 Combines **both** real hardware control channels exposed by the M60:
@@ -94,6 +96,10 @@ launch.bat              # or launch_debug.bat for console output
 # Build distributable Windows 11 installer (release\EdifierM60Control-Setup-v1.0.0.exe)
 .\packaging\build_installer.ps1
 ```
+
+## Disclaimer
+
+**Edifier M60 Control** has **no relation, affiliation, sponsorship, or endorsement** from Edifier Technology Co., Ltd. or any official Edifier entity. All trademarks and product names (including *Edifier*, *M60*, and *EDIFIER ConneX*) belong to their respective owners. This project is a completely standalone and independent development and is provided **"as is"**, without warranty of any kind, express or implied, including but not limited to fitness for a particular purpose or non-infringement. Use at your own risk.
 
 ## Credits
 
