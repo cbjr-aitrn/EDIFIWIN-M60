@@ -1,0 +1,24 @@
+Thank you for installing Edifier M60 Control!
+
+Quick Setup Tips for Best Reliability on Windows 11:
+
+1. USB-C + Bluetooth Low Energy (BLE)
+   The Edifier M60 uses USB-C strictly for digital audio (up to 96 kHz).
+   Hardware settings (EQ, input switching, smart lighting, prompt tone,
+   LDAC, and 0-16 amp volume) are controlled over BLE.
+
+2. Close EDIFIER ConneX on Your Phone
+   The M60 allows only one active BLE connection at a time.
+
+3. Prevent BLE Disconnects While Listening on USB-C
+   - BLE Keep-Alive Heartbeat (45 s) is ENABLED by default in this app.
+   - If Bluetooth still drops after ~10 minutes on USB-C, open:
+       Device Manager -> Bluetooth -> [Your Bluetooth Adapter]
+       -> Properties -> Power Management
+     and uncheck "Allow the computer to turn off this device to save power".
+
+4. Compact Speaker Widget Mode
+   Click "Speaker Widget" in the header bar (or right-click the tray icon
+   -> Speaker Widget Mode) to switch to the compact upright monitor widget.
+
+Note: This is an unofficial community tool and is not affiliated with Edifier.
